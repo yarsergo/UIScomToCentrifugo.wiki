@@ -2,11 +2,10 @@
 
 Для работы со звонками требуется установить на свой компьютер специальный «Софтфон UIS»
 
-Его необходимо скачать и установить с официального сайта UIScom.ru
-https://www.uiscom.ru/podderzhka/nastrojka-oborudovanija/?section=717
+Его необходимо скачать и установить с [официального сайта UIScom.ru](https://www.uiscom.ru/podderzhka/nastrojka-oborudovanija/?section=717)
 
-Там же есть Инструкция по работе с СофтФоном
-https://www.uiscom.ru/upload/iblock/61c/lymvicrc36ksbsioez06crtp07sj2tmk.pdf
+
+Там же есть [Инструкция по работе с СофтФоном UIS](https://www.uiscom.ru/upload/iblock/61c/lymvicrc36ksbsioez06crtp07sj2tmk.pdf)
 
 ***
 
